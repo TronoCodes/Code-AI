@@ -1,0 +1,3 @@
+// CodeAI app.js
+const { useState, useEffect, useRef } = React;
+// ...rest of the JS code... (mockAPI + React component) ...

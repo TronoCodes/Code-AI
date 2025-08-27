@@ -1,0 +1,4 @@
+/* Custom CSS for CodeAI */
+.syntax-highlight .keyword { color: #c678dd; }
+.syntax-highlight .string { color: #98c379; }
+/* ...rest of the CSS... */
